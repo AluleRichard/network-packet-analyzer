@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+websockets
+sqlalchemy
+plotly
+pandas
+scapy
+python-dotenv
